@@ -1,90 +1,130 @@
-<div align="center">
+<!-- Custom Local Animated Hero Banner (Zero external downtime!) -->
+<p align="center">
+  <img width="100%" src="./profile/banner.svg" alt="Abhijeet Zingare — AI & ML Engineering Student" />
+</p>
 
-<!-- Hero Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:1e1b4b,100:00d4ff&height=220&section=header&text=Abhijeet%20Zingare&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=AI%20%26%20ML%20Engineering%20Student%20%7C%20Python%20Developer%20%7C%20Aspiring%20SWE&descSize=16&descAlignY=63&descColor=7dd3fc" alt="Abhijeet Zingare Hero Banner" />
-
-<!-- Terminal Typing Prompt -->
-<a href="https://github.com/Abhijeet-2005">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=900&color=00D4FF&background=0D111700&center=true&vCenter=true&width=650&height=38&lines=%3E_+whoami+--role+%22AI+%26+ML+Engineering+Student%22;%3E_+python3+build.py+--focus+%22ML+%26+Backend%22;%3E_+dsa+practice+--mode+%22daily+consistency%22;%3E_+status%3A+learning+by+building+real+projects" alt="Terminal Typing SVG" />
-</a>
-
-<br/>
-
-<!-- Live Status Strip -->
-<img src="https://img.shields.io/badge/B.Tech-AI%20%26%20ML-00D4FF?style=flat-square&labelColor=0D1117" alt="Degree" />
-<img src="https://img.shields.io/badge/Location-India-10B981?style=flat-square&labelColor=0D1117" alt="Location" />
-<img src="https://img.shields.io/github/followers/Abhijeet-2005?style=flat-square&logo=github&label=Followers&color=7C3AED&labelColor=0D1117" alt="GitHub Followers" />
-<img src="https://komarev.com/ghpvc/?username=Abhijeet-2005&style=flat-square&color=00D4FF&labelColor=0D1117&label=Views" alt="Profile Views" />
-
-</div>
-
-<br/>
-
----
-
-## `>_` System Profile
-
-```text
-abhijeet@github:~$ neofetch --profile
-
-   █████╗ ███████╗     abhijeet@Abhijeet-2005
-  ██╔══██╗╚══███╔╝     --------------------------------------------
-  ███████║  ███╔╝      Role       : AI & ML Engineering Student
-  ██╔══██║ ███╔╝       Degree     : B.Tech (AI & Machine Learning)
-  ██║  ██║███████╗     Location   : India
-  ╚═╝  ╚═╝╚══════╝     Languages  : Python, C++, JS, HTML, CSS
-                       Interests  : AI, Machine Learning, Data Science
-                       Focus      : Python, DSA & Practical Projects
-                       Mindset    : Learn → Build → Iterate → Repeat
-                       Status     : Active • Improving every day
-```
+<!-- Minimal Action & Status Bar -->
+<p align="center">
+  <a href="https://fog-mode-zeta.vercel.app">
+    <img src="https://img.shields.io/badge/LIVE_PROJECT-Fog_Mode-38BDF8?style=flat-square&labelColor=0B1120&logo=vercel&logoColor=38BDF8" alt="Fog Mode Live" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/Abhijeet-2005">
+    <img src="https://img.shields.io/github/followers/Abhijeet-2005?style=flat-square&label=Followers&color=818CF8&labelColor=0B1120&logo=github&logoColor=white" alt="Followers" />
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/CONNECT-LinkedIn-0A66C2?style=flat-square&labelColor=0B1120&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <img src="https://komarev.com/ghpvc/?username=Abhijeet-2005&style=flat-square&color=10B981&labelColor=0B1120&label=Profile+Views" alt="Profile Views" />
+</p>
 
 <br/>
 
----
-
-## 🛠️ Tech Stack Matrix
-
-<div align="center">
+## 01 · Snapshot
 
 <table>
   <tr>
-    <th align="center" width="50%">💻 Languages & Web Core</th>
-    <th align="center" width="50%">🧰 Tools & Version Control</th>
-  </tr>
-  <tr>
-    <td align="center">
-      <br/>
-      <img src="https://skillicons.dev/icons?i=python,cpp,html,css,js&theme=dark&perline=5" alt="Core Languages" />
-      <br/><br/>
-      <sub><code>Python</code> • <code>C++</code> • <code>HTML</code> • <code>CSS</code> • <code>JavaScript</code></sub>
-      <br/><br/>
+    <td width="58%" valign="top">
+      <p><b>Hey, I'm Abhijeet</b> — a B.Tech student specializing in <b>Artificial Intelligence &amp; Machine Learning</b> from India.</p>
+      <p>Right now, I'm focused on strengthening my core <b>Python</b> and <b>DSA</b> fundamentals while turning ideas into real, working prototypes.</p>
+      <p><i>"Learning consistently. Building practically. Improving every day."</i></p>
     </td>
-    <td align="center">
-      <br/>
-      <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark&perline=3" alt="Tools" />
-      <br/><br/>
-      <sub><code>Git</code> • <code>GitHub</code> • <code>VS Code</code></sub>
-      <br/><br/>
+    <td width="42%" valign="top">
+      <p>
+        <b>Degree</b> · B.Tech (AI &amp; ML)<br/>
+        <b>Base</b> · India<br/>
+        <b>Focus</b> · Python, DSA &amp; ML<br/>
+        <b>Interests</b> · AI, ML &amp; Data Science<br/>
+        <b>Flagship</b> · <a href="https://github.com/Abhijeet-2005/fog-mode">Fog Mode</a>
+      </p>
     </td>
   </tr>
+</table>
+
+<br/>
+
+## 02 · Selected Work
+
+### `01` — 🌫️ Fog Mode &nbsp; ![](https://img.shields.io/github/last-commit/Abhijeet-2005/fog-mode?style=flat-square&color=10B981&labelColor=0B1120) ![](https://img.shields.io/github/stars/Abhijeet-2005/fog-mode?style=flat-square&color=38BDF8&labelColor=0B1120)
+
+A train connection **risk-classification prototype** that evaluates connection risks using simulated train data.
+
+```mermaid
+flowchart LR
+    A["Simulated Train Data"] --> B["React + Vite"]
+    B --> C["API Gateway"]
+    C --> D["AWS Lambda"]
+    D --> E["FastAPI (Python)"]
+    E --> F["Risk Classification"]
+    F --> B
+```
+
+<p>
+  <kbd>Python</kbd> <kbd>FastAPI</kbd> <kbd>React</kbd> <kbd>Vite</kbd> <kbd>AWS Lambda</kbd> <kbd>API Gateway</kbd>
+</p>
+<p>
+  <a href="https://fog-mode-zeta.vercel.app"><b>↗ Live Demo</b></a> &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/Abhijeet-2005/fog-mode"><b>⌥ Source Code</b></a>
+</p>
+
+<br/>
+
+<table>
   <tr>
-    <th align="center" width="50%">⚡ Stack Used in Projects</th>
-    <th align="center" width="50%">📚 Currently Learning</th>
-  </tr>
-  <tr>
-    <td align="center">
-      <br/>
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-      <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
-      <br/>
-      <img src="https://img.shields.io/badge/AWS%20Lambda-FF9900?style=for-the-badge" alt="AWS Lambda" />
-      <img src="https://img.shields.io/badge/API%20Gateway-232F3E?style=for-the-badge" alt="API Gateway" />
-      <br/><br/>
+    <td width="33%" valign="top">
+      <b><code>02</code> · 🐍 Python Practice</b><br/><br/>
+      <img src="https://img.shields.io/github/last-commit/Abhijeet-2005/python_practice?style=flat-square&color=10B981&labelColor=0B1120" alt="Active" />
+      <p>A collection of Python exercises, core concepts, and practice programs.</p>
+      <a href="https://github.com/Abhijeet-2005/python_practice"><b>⌥ Repository →</b></a>
     </td>
-    <td align="center">
-      <br/>
-      <img src="https://img.shields.io/badge/Python-Core-00D4FF?style=flat-square&labelColor=0D1117" alt="Python" />
-      <img src="https://img.shields.io/badge/DSA-Problem%20Solving-7C3AED?style=flat-square&labelColor=0D1117" alt="DSA" />
-      <img src="https://img.shields.io/badge/Machine%20Learning-Fundamentals-10B981?style=flat-square&labelColor=0D
+    <td width="33%" valign="top">
+      <b><code>03</code> · 🎬 Movie Recommender</b><br/><br/>
+      <img src="https://img.shields.io/badge/BUILT-AI_Assisted-818CF8?style=flat-square&labelColor=0B1120" alt="AI Assisted" />
+      <p>A movie recommendation project built with AI assistance.</p>
+      <a href="https://github.com/Abhijeet-2005/python_practice/tree/main/PROJECTS/MOVIE_RECOMMENDER"><b>⌥ Open Folder →</b></a>
+    </td>
+    <td width="34%" valign="top">
+      <b><code>04</code> · 🛒 E-commerce Project</b><br/><br/>
+      <img src="https://img.shields.io/badge/STATUS-Planned-F59E0B?style=flat-square&labelColor=0B1120" alt="Planned" />
+      <p>Full-stack e-commerce application. Scope and tech stack are yet to be finalised.</p>
+      <sub><code>ROADMAP</code></sub>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+## 03 · Stack &amp; Current Track
+
+| Layer | Technologies |
+| :--- | :--- |
+| **Core Languages** | <img src="https://skillicons.dev/icons?i=python,cpp,html,css,js&theme=dark&perline=5" height="30" alt="Core Languages" /> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark&perline=3" height="30" alt="Tools" /> |
+| **Used in Projects** | `FastAPI` · `React` · `Vite` · `AWS Lambda` · `API Gateway` |
+| **Currently Learning** | `Python` · `DSA` · `Machine Learning` · `Git & GitHub` · `Web Dev Fundamentals` |
+
+<br/>
+
+## 04 · Activity &amp; Analytics
+
+<p align="center">
+  <img src="./profile/stats.svg" alt="GitHub Statistics" height="165" />
+  &nbsp;
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhijeet-2005&layout=compact&bg_color=0B1120&title_color=38BDF8&text_color=E2E8F0&hide_border=true&card_width=320" alt="Most Used Languages" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Abhijeet-2005&background=0B1120&border=1E293B&stroke=1E293B&ring=38BDF8&fire=818CF8&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Abhijeet-2005&bg_color=0b1120&color=38bdf8&line=818cf8&point=ffffff&area=true&area_color=38bdf8&hide_border=true&radius=12&custom_title=Contribution%20Activity" alt="Contribution Activity Graph" />
+</p>
+
+---
+
+<p align="center">
+  <sub>Built by <b>Abhijeet Zingare</b> · Learning consistently, building practically, improving every day. 🚀</sub>
+</p>
