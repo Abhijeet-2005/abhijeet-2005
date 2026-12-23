@@ -1,7 +1,6 @@
 <!-- Custom Local Animated Hero Banner (Zero external downtime!) -->
-<img width="100%" src="./profile/header.svg" alt="Abhijeet Zingare" />
 <p align="center">
-  <img width="100%" src="./profile/banner.svg" alt="Abhijeet Zingare — AI & ML Engineering Student" />
+  <img width="100%" src="./profile/header.svg" alt="Abhijeet Zingare"  — AI & ML Engineering Student" />
 </p>
 
 <!-- Minimal Action & Status Bar -->
